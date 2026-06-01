@@ -1,0 +1,14 @@
+- name: "Dasari Vinay"
+  dob: "2000-01-01"
+  mobile: "863***"
+
+  addresses:
+    - type: perm
+      street: 101
+      appartmentName: balaji
+      city: "HYD"
+
+    - type: curr
+      street: 101
+      appartmentName: balaji
+      city: "HYD"
